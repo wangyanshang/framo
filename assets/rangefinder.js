@@ -11,18 +11,32 @@
     const stripEl = shell.querySelector("[data-rf-strip]");
     const stripCountEl = shell.querySelector("[data-rf-count]");
     const stockButtons = Array.from(shell.querySelectorAll("[data-stock-btn]"));
+    const chassisButtons = Array.from(shell.querySelectorAll("[data-chassis-btn]"));
+    const focalButtons = Array.from(shell.querySelectorAll("[data-focal-btn]"));
+    const evDownBtn = shell.querySelector("[data-ev-down]");
+    const evUpBtn = shell.querySelector("[data-ev-up]");
+    const evReadout = shell.querySelector("[data-ev-readout]");
     const alignBtn = shell.querySelector("[data-rf-align]");
     const snapBtn = shell.querySelector("[data-rf-snap]");
 
     const STOCK_META = {
-      t1: { label: "SONY T1 · Cool Teal", short: "T1", cls: "stock-t1" },
-      ixus: { label: "IXUS · Warm Gold", short: "IXUS", cls: "stock-ixus" },
-      fuji: { label: "FUJI · Crisp Mint", short: "FUJI", cls: "stock-fuji" },
-      gr: { label: "GR · High-Contrast", short: "GR", cls: "stock-gr" }
+      t1s: { label: "T1-S · Y2K Cool Flash", short: "T1-S", cls: "stock-t1s" },
+      ix85: { label: "IX-85 · Warm Gold Skin", short: "IX-85", cls: "stock-ix85" },
+      f400: { label: "F-400 · Cyan Street", short: "F-400", cls: "stock-f400" },
+      gr28: { label: "GR-28 · Hi-Contrast B&W", short: "GR-28", cls: "stock-gr28" }
+    };
+
+    const FOCAL_SCALES = {
+      "0.5x": 0.92,
+      "1x": 1.0,
+      "35mm": 1.12,
+      "50mm": 1.24
     };
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let currentStock = "t1";
+    let currentStock = "t1s";
+    let currentFocal = "1x";
+    let evSteps = 0; // -3..+3 in 0.3 EV increments
     let targetX = 48;
     let targetY = -28;
     let curX = 48;
@@ -33,7 +47,6 @@
     let lockedSince = null;
     let autoSnappedForLock = false;
     let shotCount = 0;
-    let animatingDemo = false;
 
     const clamp = (val, min, max) => Math.max(min, Math.min(max, val));
 
@@ -46,6 +59,35 @@
         const active = btn.getAttribute("data-stock-btn") === stockKey;
         btn.setAttribute("aria-pressed", active ? "true" : "false");
       });
+    }
+
+    function updateChassis(finish) {
+      const normalized = finish === "silver" ? "silver" : "titanium";
+      shell.setAttribute("data-chassis", normalized);
+      chassisButtons.forEach((btn) => {
+        const active = btn.getAttribute("data-chassis-btn") === normalized;
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    }
+
+    function updateFocal(focalKey) {
+      if (!FOCAL_SCALES[focalKey]) return;
+      currentFocal = focalKey;
+      focalButtons.forEach((btn) => {
+        const active = btn.getAttribute("data-focal-btn") === focalKey;
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    }
+
+    function updateEV(nextSteps) {
+      evSteps = clamp(nextSteps, -3, 3);
+      const evVal = (evSteps / 3).toFixed(1);
+      const sign = evSteps > 0 ? "+" : "";
+      if (evReadout) {
+        evReadout.textContent = `EV ${sign}${evVal}`;
+      }
+      const mult = (1 + evSteps * 0.055).toFixed(3);
+      viewport.style.setProperty("--ev-mult", mult);
     }
 
     function triggerShutter(modeLabel) {
@@ -61,14 +103,21 @@
       const thumb = document.createElement("div");
       thumb.className = "rf-thumb " + meta.cls;
       const idx = String(shotCount).padStart(2, "0");
-      thumb.title = "Frame #" + idx + " · " + meta.label + " (" + modeLabel + ")";
+      thumb.title = "Frame #" + idx + " · " + meta.label + " (" + currentFocal + " · " + modeLabel + ")";
       thumb.textContent = "#" + idx + " " + meta.short;
       stripEl.prepend(thumb);
       while (stripEl.children.length > 6) {
         stripEl.lastElementChild.remove();
       }
-      stripCountEl.textContent = shotCount + (shotCount === 1 ? " frame saved · RAW + CCD" : " frames saved · RAW + CCD");
-      statusText.textContent = modeLabel === "AUTO" ? "AUTO-SNAP CAPTURED · EYES OPEN" : "SHUTTER CAPTURED · DUAL-SAVE";
+      stripCountEl.textContent =
+        shotCount +
+        (shotCount === 1
+          ? " frame · 35mm Contact Sheet"
+          : " frames · 35mm Contact Sheet");
+      statusText.textContent =
+        modeLabel === "AUTO"
+          ? "AF LOCK · AUTO-SNAP CAPTURED"
+          : "TWO-STAGE SHUTTER · DUAL-SAVE";
     }
 
     function scatterFrame() {
@@ -82,8 +131,9 @@
       curX += (targetX - curX) * lerp;
       curY += (targetY - curY) * lerp;
 
+      const scale = FOCAL_SCALES[currentFocal] || 1;
       liveFrame.style.transform = `translate(calc(-50% + ${curX.toFixed(1)}px), calc(-50% + ${curY.toFixed(1)}px))`;
-      scene.style.transform = `translate(${(-curX * 0.14).toFixed(1)}px, ${(-curY * 0.14).toFixed(1)}px)`;
+      scene.style.transform = `translate(${(-curX * 0.14).toFixed(1)}px, ${(-curY * 0.14).toFixed(1)}px) scale(${scale})`;
 
       const dist = Math.hypot(curX, curY);
       const isLocked = dist < 11;
@@ -92,10 +142,9 @@
         shell.classList.add("is-locked");
         if (lockedSince === null) {
           lockedSince = now;
-          statusText.textContent = "DUAL-FRAME LOCK · CHECKING EYES...";
+          statusText.textContent = "AF EMERALD LOCK · EYE CHECK...";
         } else if (!autoSnappedForLock && now - lockedSince > 280) {
           autoSnappedForLock = true;
-          animatingDemo = false;
           triggerShutter("AUTO");
         }
       } else {
@@ -106,7 +155,7 @@
         const dy = Math.round(curY);
         const hintX = Math.abs(dx) < 8 ? "CENTER" : dx > 0 ? "LEFT" : "RIGHT";
         const hintY = Math.abs(dy) < 8 ? "LEVEL" : dy > 0 ? "UP" : "DOWN";
-        statusText.textContent = `SHIFT ${hintX} / ${hintY} · Δ${Math.round(dist)}px`;
+        statusText.textContent = `LCD ${currentFocal} · ${hintX}/${hintY} Δ${Math.round(dist)}px`;
       }
 
       if (latencyEl && Math.floor(now / 260) !== Math.floor((now - 16) / 260)) {
@@ -119,7 +168,6 @@
 
     viewport.addEventListener("pointerdown", (e) => {
       dragging = true;
-      animatingDemo = false;
       lastClientX = e.clientX;
       lastClientY = e.clientY;
       viewport.setPointerCapture(e.pointerId);
@@ -150,6 +198,25 @@
       });
     });
 
+    chassisButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        updateChassis(btn.getAttribute("data-chassis-btn"));
+      });
+    });
+
+    focalButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        updateFocal(btn.getAttribute("data-focal-btn"));
+      });
+    });
+
+    if (evDownBtn) {
+      evDownBtn.addEventListener("click", () => updateEV(evSteps - 1));
+    }
+    if (evUpBtn) {
+      evUpBtn.addEventListener("click", () => updateEV(evSteps + 1));
+    }
+
     if (alignBtn) {
       alignBtn.addEventListener("click", () => {
         if (Math.hypot(targetX, targetY) < 12) {
@@ -162,7 +229,6 @@
           targetX = 0;
           targetY = 0;
         }
-        animatingDemo = true;
       });
     }
 
@@ -172,7 +238,10 @@
       });
     }
 
-    updateStock("t1");
+    updateChassis("titanium");
+    updateFocal("1x");
+    updateEV(0);
+    updateStock("t1s");
     requestAnimationFrame(step);
   }
 
