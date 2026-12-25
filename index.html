@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Framo — 15ms On-Device Dual-Frame &amp; Co-Shoot CCD Camera for iOS</title>
+  <meta name="description" content="Framo is the 15ms on-device framing and dual-iPhone Co-Shoot retro CCD camera for iOS. Zero 2-second cloud lag, zero uploads, 120Hz gyro guidance, and authentic CCD color.">
+  <link rel="canonical" href="https://wangyanshang.github.io/framo/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/site.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Framo">
+  <meta property="og:title" content="Framo — 15ms On-Device Dual-Frame &amp; Co-Shoot CCD Camera">
+  <meta property="og:description" content="Zero 2-second cloud lag. Zero ruined couple photos. Overlap the 120Hz dual frame, sync a second iPhone with zero cellular data, and shoot authentic retro CCD.">
+  <meta property="og:url" content="https://wangyanshang.github.io/framo/">
+  <meta property="og:image" content="https://wangyanshang.github.io/framo/assets/og-framo.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Framo 15ms Dual-Frame and Co-Shoot CCD Camera optical viewfinder preview">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Framo — 15ms Dual-Frame &amp; Co-Shoot CCD Camera">
+  <meta name="twitter:description" content="Zero cloud lag. Zero uploads. 120Hz gyro Dual-Frame Lock, nearby Dual-iPhone Co-Shoot Monitor, and 4 authentic CCD stocks.">
+  <meta name="twitter:image" content="https://wangyanshang.github.io/framo/assets/og-framo.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Framo",
+        "operatingSystem": "iOS",
+        "applicationCategory": "PhotographyApplication",
+        "url": "https://wangyanshang.github.io/framo/",
+        "image": "https://wangyanshang.github.io/framo/assets/og-framo.png",
+        "description": "15ms on-device dual-frame optical guidance, 120Hz gyro tracking, eye-open Auto-Snap, zero-data dual-iPhone Co-Shoot Monitor over MultipeerConnectivity, and authentic retro CCD camera color pipelines for iOS.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Forever",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Framo Pro Annual",
+            "price": "9.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Framo Pro Lifetime",
+            "price": "19.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why is Framo under 15ms when other AI camera apps take 2+ seconds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Framo runs Apple Vision subject geometry and 120Hz CoreMotion gyroscope fusion strictly on-device. No frame ever leaves your iPhone for a cloud vision model, eliminating network round-trips and server bottlenecks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Dual-iPhone Co-Shoot Monitor require Wi-Fi, cell signal, or an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Co-Shoot Monitor uses Apple MultipeerConnectivity over peer-to-peer Bluetooth and Wi-Fi Direct. It works in airplane mode with Wi-Fi and Bluetooth enabled, uses zero cellular data, and requires zero sign-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Framo upload my photos or camera feed to any server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Framing inference, blink detection, CCD color rendering, and dual-iPhone peer sync all stay strictly local on your devices. Photos are saved directly to your Apple Photos library only when you capture."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included for free vs Framo Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free Forever ($0) includes <15ms On-Device Dual-Frame Guidance, 120Hz Gyro Tracking, Eye-Open Auto-Snap, SONY T1 and FUJI CCD recipes, and Lossless Original Dual-Save. Framo Pro ($9.99/year or $19.99 Lifetime, with a $12.99 48-hour launch early-bird offer) unlocks the full retro CCD vault including IXUS and GR plus upcoming rolls, unlimited Dual-iPhone Nearby Zero-Data Co-Shoot Monitor with Tap-to-Pin framing, and Batch Non-Destructive Re-Grade."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Framo Home">
+        <img class="brand-mark" src="./assets/favicon.svg" alt="" width="30" height="30">
+        <span>Framo</span>
+        <span class="brand-tag">iOS</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="hide-sm" href="#coshoot">Co-Shoot</a>
+        <a class="hide-sm" href="#compare">Compare</a>
+        <a class="hide-sm" href="#pricing">Pricing</a>
+        <a href="./support/">Support</a>
+        <a class="nav-cta" href="#waitlist">Launch Waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>15ms On-Device · Zero Cloud Uploads</span>
+          </div>
+          <h1>Framo — The 15ms On-Device Framing &amp; Dual-iPhone Co-Shoot CCD Camera.</h1>
+          <p class="hero-sub">
+            Zero 2-second cloud lag. Zero ruined couple photos. Point, overlap the dual frame, and shoot authentic retro CCD.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#waitlist">Join Private Launch Waitlist</a>
+            <a class="btn btn-secondary" href="#rangefinder">Try Interactive Rangefinder</a>
+          </div>
+          <p class="beta-note">
+            Currently in private TestFlight field tuning. Zero accounts, zero cookies, zero external trackers.
+          </p>
+          <div class="telemetry-strip" aria-label="Core performance metrics">
+            <div class="telemetry-item">
+              <span class="telemetry-val">&lt;15ms</span>
+              <span class="telemetry-lbl">On-Device Vision Lock</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-val">120Hz</span>
+              <span class="telemetry-lbl">CoreMotion Gyro Frame</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-val">0 B</span>
+              <span class="telemetry-lbl">Cloud Image Uploads</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="rangefinder-shell" id="rangefinder" tabindex="-1">
+          <div class="rf-top">
+            <div class="rf-status">
+              <span class="rf-led" aria-hidden="true"></span>
+              <span data-rf-status>DRAG TO OVERLAP DUAL FRAME</span>
+            </div>
+            <div class="rf-readout">
+              <span data-rf-latency>14.1ms · 120Hz</span>
+            </div>
+          </div>
+
+          <div class="rf-viewport" data-stock="t1" role="application" aria-label="Interactive Dual-Frame Lock viewfinder preview. Drag inside to align the white live frame onto the dashed target frame.">
+            <svg class="rf-scene" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#222A30"/>
+                  <stop offset="52%" stop-color="#4A5248"/>
+                  <stop offset="100%" stop-color="#26251E"/>
+                </linearGradient>
+                <radialGradient id="sunBloom" cx="72%" cy="22%" r="36%">
+                  <stop offset="0%" stop-color="#F7E4BA" stop-opacity="0.88"/>
+                  <stop offset="45%" stop-color="#C8B17E" stop-opacity="0.32"/>
+                  <stop offset="100%" stop-color="#222A30" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="wallLeft" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#36352C"/>
+                  <stop offset="100%" stop-color="#1E1E19"/>
+                </linearGradient>
+                <linearGradient id="coatGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#5B5946"/>
+                  <stop offset="100%" stop-color="#2E2E24"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="480" fill="url(#skyGrad)"/>
+              <rect width="640" height="480" fill="url(#sunBloom)"/>
+              <!-- Coastal terrace / editorial architectural backdrop -->
+              <rect x="0" y="292" width="640" height="188" fill="#1C1C17"/>
+              <path d="M0 110 L175 148 L175 312 L0 330 Z" fill="url(#wallLeft)"/>
+              <path d="M476 136 L640 104 L640 318 L476 298 Z" fill="#292A23"/>
+              <line x1="175" y1="298" x2="476" y2="298" stroke="#6E6D54" stroke-opacity="0.5" stroke-width="2"/>
+              <line x1="0" y1="340" x2="640" y2="340" stroke="#F4F2EA" stroke-opacity="0.08" stroke-width="1"/>
+              <!-- Warm streetlamp specular highlight & optical bokeh for CCD halation -->
+              <circle cx="456" cy="112" r="14" fill="#FFF2CE" fill-opacity="0.92"/>
+              <circle cx="456" cy="112" r="42" fill="#F2CA7B" fill-opacity="0.28"/>
+              <circle cx="136" cy="176" r="22" fill="#D5C59A" fill-opacity="0.16"/>
+              <circle cx="518" cy="196" r="16" fill="#C4D4CA" fill-opacity="0.18"/>
+              <!-- Minimalist editorial portrait silhouette on center optical axis -->
+              <g transform="translate(320 242)">
+                <path d="M-108 164 C-96 86 -56 58 0 58 C56 58 96 86 108 164 Z" fill="url(#coatGrad)"/>
+                <path d="M-38 62 L0 112 L38 62 L24 52 L-24 52 Z" fill="#2A2A22"/>
+                <rect x="-14" y="18" width="28" height="38" rx="11" fill="#C5A284"/>
+                <ellipse cx="0" cy="-16" rx="31" ry="39" fill="#D4B090"/>
+                <path d="M-33 -18 C-34 -56 34 -58 34 -16 C35 -2 30 14 25 22 C23 2 22 -24 14 -32 C4 -38 -16 -36 -25 -24 C-29 -16 -30 4 -26 20 C-31 12 -33 -4 -33 -18 Z" fill="#1F1D18"/>
+                <ellipse cx="14" cy="-22" rx="18" ry="26" fill="#F6DFB3" fill-opacity="0.16"/>
+              </g>
+            </svg>
+            <div class="rf-halation" aria-hidden="true"></div>
+            <div class="rf-vignette" aria-hidden="true"></div>
+            <div class="rf-hud">
+              <div class="rf-badge-tl">AUTO-SNAP · EYE CHECK</div>
+              <div class="rf-badge-tr" data-rf-stock-label>SONY T1 · Cool Teal</div>
+              <div class="rf-target-frame" aria-hidden="true"></div>
+              <div class="rf-crosshair" aria-hidden="true"></div>
+              <div class="rf-live-frame" aria-hidden="true">
+                <span class="rf-live-corner tl"></span>
+                <span class="rf-live-corner tr"></span>
+                <span class="rf-live-corner bl"></span>
+                <span class="rf-live-corner br"></span>
+              </div>
+              <div class="rf-hint">Drag frame to overlap target</div>
+              <div class="rf-datestamp">98 12 25</div>
+            </div>
+            <div class="rf-flash" aria-hidden="true"></div>
+          </div>
+
+          <div class="rf-controls">
+            <div class="stock-pills" role="group" aria-label="Select retro CCD stock">
+              <button class="stock-pill" type="button" data-stock-btn="t1" aria-pressed="true">SONY T1</button>
+              <button class="stock-pill" type="button" data-stock-btn="ixus" aria-pressed="false">IXUS</button>
+              <button class="stock-pill" type="button" data-stock-btn="fuji" aria-pressed="false">FUJI</button>
+              <button class="stock-pill" type="button" data-stock-btn="gr" aria-pressed="false">GR</button>
+            </div>
+            <div class="rf-actions">
+              <button class="rf-mini-btn" type="button" data-rf-align>Auto-Align</button>
+              <button class="rf-mini-btn" type="button" data-rf-snap>Snap</button>
+            </div>
+          </div>
+
+          <div class="rf-strip-wrap">
+            <div class="rf-strip" data-rf-strip aria-live="polite">
+              <span class="rf-strip-empty">Overlap the frames until green lock fires Auto-Snap.</span>
+            </div>
+            <span class="rf-readout" data-rf-count>0 frames saved · RAW + CCD</span>
+          </div>
+
+          <p class="rf-disclaimer">
+            <span>Interactive Preview · Real camera footage coming after field beta</span>
+            <span>Zero network calls</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="coshoot">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Dual-iPhone Co-Shoot &amp; Optical Engine</p>
+          <h2>Let the subject frame themselves live — with zero cellular data.</h2>
+          <p>
+            Turn a second iPhone into a nearby Co-Shoot Monitor over Apple MultipeerConnectivity. Tap where you want to stand, lock the exact target coordinates on the photographer's viewfinder, and let Dual-Frame Lock handle the shutter.
+          </p>
+        </div>
+
+        <div class="coshoot-grid">
+          <div class="glass-card" id="coshoot-demo">
+            <div class="coshoot-stage">
+              <div class="device-pane">
+                <div class="device-label">
+                  <span>PEER MONITOR iPHONE</span>
+                  <span>TAP-TO-PIN</span>
+                </div>
+                <div class="pin-pad" data-peer-pad title="Click anywhere to set Tap-to-Pin coordinates; double-click to reset to AI">
+                  <div class="pin-marker" data-peer-pin></div>
+                </div>
+              </div>
+              <div class="device-pane">
+                <div class="device-label">
+                  <span>HOST CAMERA iPHONE</span>
+                  <span>LIVE RECEIVER</span>
+                </div>
+                <div class="pin-pad is-readonly">
+                  <div class="pin-marker" data-host-pin></div>
+                </div>
+              </div>
+            </div>
+            <div class="pin-meta">
+              <span data-pin-mode>AI Auto-Subject · P2P Sync</span>
+              <span>Anchor <strong data-pin-coords>(0.50, 0.46)</strong></span>
+            </div>
+            <div class="rf-controls">
+              <span class="rf-strip-empty">Click Peer Monitor to pin an anchor. Double-tap resets to AI framing.</span>
+              <button class="rf-mini-btn" type="button" data-pin-reset>Double-Tap Reset to AI</button>
+            </div>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-code">MultipeerConnectivity</span>
+              <h3>Nearby Zero-Data Co-Shoot Monitor</h3>
+              <p>Direct encrypted Bluetooth and Wi-Fi Direct peer link between two iPhones. Works underground, on flights, or abroad with zero roaming and zero server relay.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-code">&lt;15ms Vision + 120Hz Gyro</span>
+              <h3>Dual-Frame Lock &amp; Eye-Open Auto-Snap</h3>
+              <p>Apple Vision subject geometry fuses with 120Hz CoreMotion sensors so the guide frame never jitters. Auto-Snap waits for open eyes before releasing the shutter.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-code">CoreImage + Metal</span>
+              <h3>Authentic CCD Halation &amp; Date Stamp</h3>
+              <p>Four curated optical recipes (SONY T1, IXUS, FUJI, GR) with highlight halation, tactile grain, optional amber date stamp, and lossless original dual-save.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-code">0 Cloud Uploads</span>
+              <h3>Private by Architecture</h3>
+              <p>No cloud vision APIs, no account wall, no third-party analytics SDKs. Every pixel stays inside your device memory and your Apple Photos library.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Direct Comparison</p>
+          <h2>Built for real-world framing speed, not cloud demos.</h2>
+          <p>
+            Most retro cameras skip framing help entirely, while cloud VLM "boyfriend cameras" stall for 2–4 seconds per hint. Framo merges optical guidance, live Co-Shoot sync, and retro CCD rendering in one local pipeline.
+          </p>
+        </div>
+
+        <div class="table-shell">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th scope="col">Capability</th>
+                <th scope="col" class="col-framo">Framo</th>
+                <th scope="col">Dazz Cam / ProCCD</th>
+                <th scope="col">NOMO CAM</th>
+                <th scope="col">Cloud VLM "Boyfriend Cameras"</th>
+                <th scope="col">Stock iOS Camera</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Framing Latency</th>
+                <td class="col-framo"><span class="tag-yes">&lt;15ms On-Device</span> (120Hz Gyro)</td>
+                <td><span class="tag-no">None</span></td>
+                <td><span class="tag-no">None</span></td>
+                <td>2,000–4,000ms cloud round-trip</td>
+                <td>Level line only</td>
+              </tr>
+              <tr>
+                <th scope="row">Dual-iPhone Live Co-Shoot Monitor &amp; Tap-to-Pin</th>
+                <td class="col-framo"><span class="tag-yes">Built-in P2P</span> (Zero cellular data)</td>
+                <td><span class="tag-no">No</span></td>
+                <td><span class="tag-no">No</span></td>
+                <td><span class="tag-no">No</span></td>
+                <td>Apple Watch preview only</td>
+              </tr>
+              <tr>
+                <th scope="row">Blink-Safe Auto-Snap</th>
+                <td class="col-framo"><span class="tag-yes">Eye-Open Auto-Snap</span> + Manual mode</td>
+                <td><span class="tag-no">Manual only</span></td>
+                <td><span class="tag-no">Manual only</span></td>
+                <td>Voice prompt only</td>
+                <td><span class="tag-no">Manual only</span></td>
+              </tr>
+              <tr>
+                <th scope="row">CCD Halation + Dual-Save Original</th>
+                <td class="col-framo"><span class="tag-yes">4 CCD Stocks + Lossless Original</span></td>
+                <td>Retro filters (limited dual-save)</td>
+                <td>Retro film styles</td>
+                <td><span class="tag-no">No retro CCD pipeline</span></td>
+                <td>Photographic Styles only</td>
+              </tr>
+              <tr>
+                <th scope="row">Privacy / Cloud Cost</th>
+                <td class="col-framo"><span class="tag-yes">0 Cloud Uploads</span> · Works offline</td>
+                <td>Local capture</td>
+                <td>Local capture</td>
+                <td>Uploads frames · token/subscription tax</td>
+                <td>Local capture</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Single Source of Truth Pricing</p>
+          <h2>Transparent App Store pricing. Zero cloud tax.</h2>
+          <p>
+            Because every frame runs on Apple Silicon instead of rented cloud GPUs, core Dual-Frame Lock stays free forever and Framo Pro offers a straightforward lifetime option.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div>
+              <span class="price-badge">Core Camera</span>
+              <h3>Free Forever</h3>
+              <div class="price-amount">$0 <span>/ forever</span></div>
+              <p class="price-sub">No sign-up · No watermark</p>
+              <ul class="check-list">
+                <li>&lt;15ms On-Device Dual-Frame Guidance</li>
+                <li>120Hz Gyro Tracking</li>
+                <li>Eye-Open Auto-Snap</li>
+                <li>SONY T1 &amp; FUJI CCD recipes</li>
+                <li>Lossless Original Dual-Save</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary" href="#waitlist">Get Launch Notification</a>
+          </article>
+
+          <article class="price-card featured">
+            <div>
+              <span class="price-badge">Full Studio Unlock</span>
+              <h3>Framo Pro</h3>
+              <div class="price-amount">$9.99 <span>/ year</span></div>
+              <p class="price-sub">or $19.99 Lifetime · $12.99 48h Launch Early-Bird</p>
+              <ul class="check-list">
+                <li>Everything in Free Forever</li>
+                <li>Full Retro CCD Vault (IXUS, GR &amp; upcoming rolls)</li>
+                <li>Unlimited Dual-iPhone Nearby Zero-Data Co-Shoot Monitor &amp; Tap-to-Pin Framing</li>
+                <li>Batch Non-Destructive Re-Grade</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary" href="#waitlist">Lock $12.99 Launch Early-Bird Alert</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Frequently Asked Questions</p>
+          <h2>Straight answers before you install.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Why is Framo under 15ms when cloud AI camera apps lag by 2+ seconds?</summary>
+            <p>Cloud vision models compress your camera feed, upload it over mobile networks, wait in a GPU queue, and send back stale framing instructions after you have already moved. Framo computes subject geometry with on-device Apple Vision and fuses it with 120Hz CoreMotion gyroscope data locally in under 15ms.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does Dual-iPhone Co-Shoot Monitor work without internet?</summary>
+            <p>Both iPhones open Framo and connect directly over Apple MultipeerConnectivity (peer-to-peer Bluetooth discovery + encrypted Wi-Fi Direct). The person being photographed sees the live preview on their phone, taps to pin an exact (x, y) framing anchor, or double-taps to hand framing back to on-device AI.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are my photos or camera frames ever uploaded?</summary>
+            <p>No. Framo has zero backend image servers, zero analytics SDKs, and zero user accounts. Photos remain strictly on your device and write to Apple Photos only when you grant permission.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will I lose my clean original photo when shooting a retro CCD stock?</summary>
+            <p>No. Lossless Original Dual-Save is included in Free Forever, keeping your clean original alongside your graded CCD capture so you can compare or re-grade later without quality loss.</p>
+          </details>
+          <details class="faq-item">
+            <summary>When is the public App Store launch?</summary>
+            <p>Framo is currently undergoing private TestFlight field tuning to verify real-world framing latency, skin tones across all four CCD stocks, and dual-iPhone stability. Join the zero-spam GitHub launch notification thread below to get the public release link and the 48-hour $12.99 Lifetime early-bird window.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="waitlist">
+      <div class="container">
+        <div class="waitlist-panel">
+          <div>
+            <p class="section-kicker">Private TestFlight · Public Launch Soon</p>
+            <h2>Join the Private Launch Waitlist</h2>
+            <p>
+              Framo is currently in private TestFlight field tuning. To keep this site 100% zero-tracker and zero-database, launch alerts and early-bird release notifications are published directly in our public GitHub repository. Star or subscribe to the launch thread to get pinged the moment App Store v1.0 goes live with the 48-hour $12.99 Lifetime offer.
+            </p>
+          </div>
+          <div class="waitlist-actions">
+            <a class="btn btn-primary" href="https://github.com/wangyanshang/framo/issues" target="_blank" rel="noopener noreferrer">Subscribe on GitHub Launch Tracker</a>
+            <a class="btn btn-secondary" href="./support/">Read Setup &amp; Co-Shoot Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Framo</strong> · 15ms On-Device Dual-Frame &amp; Co-Shoot CCD Camera for iOS
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="./privacy/">Privacy</a>
+        <a href="./terms/">Terms</a>
+        <a href="./support/">Support</a>
+        <a href="https://github.com/wangyanshang/framo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="./llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./assets/rangefinder.js" defer></script>
+</body>
+</html>

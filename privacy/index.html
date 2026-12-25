@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Framo</title>
+  <meta name="description" content="Framo Privacy Policy: 100% on-device Vision, CoreImage, and CoreMotion processing, encrypted peer-to-peer MultipeerConnectivity Co-Shoot, zero image uploads, and zero tracking SDKs.">
+  <link rel="canonical" href="https://wangyanshang.github.io/framo/privacy/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Framo Home">
+        <img class="brand-mark" src="../assets/favicon.svg" alt="" width="30" height="30">
+        <span>Framo</span>
+        <span class="brand-tag">iOS</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../privacy/" aria-current="page">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="container">
+        <p class="section-kicker">Privacy Policy</p>
+        <h1>100% On-Device. Zero Image Uploads.</h1>
+        <p class="doc-meta">Effective Date: December 25, 2026 · Applies to Framo for iOS and this website</p>
+      </div>
+    </section>
+
+    <section class="container doc-body">
+      <div class="doc-card">
+        <h2>1. Core Privacy Principle</h2>
+        <p>
+          Framo is engineered so that your camera feed, framing geometry, and captured photographs never leave your devices. We do not operate cloud image-processing servers, we do not require user accounts, and we do not embed third-party advertising, behavioral profiling, or analytics SDKs.
+        </p>
+      </div>
+
+      <div class="doc-card">
+        <h2>2. Strictly On-Device Camera &amp; Sensor Processing</h2>
+        <ul>
+          <li><strong>Apple Vision &amp; Face/Subject Geometry:</strong> Dual-Frame Lock subject detection and Eye-Open Auto-Snap blink checks execute exclusively in local device memory via Apple Vision. Frame buffers are discarded immediately after inference.</li>
+          <li><strong>CoreMotion (120Hz Gyroscope):</strong> Device orientation and motion stabilization telemetry are read locally to damp optical guidance frames and are never logged or transmitted off-device.</li>
+          <li><strong>CoreImage &amp; Metal Rendering:</strong> Retro CCD color recipes (SONY T1, IXUS, FUJI, GR), halation, and optional amber date stamps are rendered locally on your iPhone GPU.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card">
+        <h2>3. Dual-iPhone Co-Shoot Monitor (MultipeerConnectivity)</h2>
+        <p>
+          When you explicitly start a Dual-iPhone Co-Shoot session, Framo uses Apple's <code>MultipeerConnectivity</code> framework to establish a direct, end-to-end encrypted peer-to-peer connection over local Bluetooth and Wi-Fi Direct between the Host Camera iPhone and your paired Peer Monitor iPhone.
+        </p>
+        <ul>
+          <li>No preview frames, Tap-to-Pin coordinates, or shutter commands pass through any external internet server or cloud relay.</li>
+          <li>Sessions end immediately when either device disconnects or closes the Co-Shoot session.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card">
+        <h2>4. Apple Photos Library &amp; Permissions</h2>
+        <ul>
+          <li><strong>Camera Permission:</strong> Required solely to show the live viewfinder, run local Dual-Frame Lock, and capture photos.</li>
+          <li><strong>Photos Permission:</strong> Used strictly to save your captured CCD images and optional Lossless Original Dual-Save copies to your local Apple Photos library, or to load a photo you explicitly choose for non-destructive re-grading.</li>
+          <li><strong>Local Network &amp; Bluetooth Permissions:</strong> Requested only if you use Dual-iPhone Co-Shoot Monitor to discover and connect to your nearby peer iPhone.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card">
+        <h2>5. In-App Purchases &amp; Website Privacy</h2>
+        <ul>
+          <li><strong>App Store Billing:</strong> All Framo Pro subscriptions and lifetime unlocks are processed directly by Apple via StoreKit. Framo never receives your payment card, billing address, or Apple Account credentials.</li>
+          <li><strong>Static Website:</strong> This official website uses zero cookies, zero advertising pixels, and zero third-party tracking scripts. Standard infrastructure access logs are handled by GitHub Pages in accordance with GitHub's privacy policy.</li>
+          <li><strong>Optional Anonymous Diagnostics:</strong> If you tap <em>Copy Diagnostics</em> in Settings and voluntarily share a bug report via GitHub Issues, only non-identifying technical metadata (iOS version, device family, app version, permission states, and pipeline timing metrics) is copied to your clipboard. No photos, names, or location data are included.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card">
+        <h2>6. GDPR, Data Deletion &amp; Contact</h2>
+        <p>
+          Because Framo does not collect, store, or process personal data on external servers, you remain in complete control of all data on your device. Deleting your photos in Apple Photos and uninstalling Framo permanently removes all local app data and settings.
+        </p>
+        <p>
+          For privacy questions, GDPR inquiries, or support requests, visit our <a href="../support/">Support Center</a> or open a ticket on our <a href="https://github.com/wangyanshang/framo/issues" target="_blank" rel="noopener noreferrer">GitHub Issue Tracker</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Framo</strong> · Privacy Policy</div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+        <a href="https://github.com/wangyanshang/framo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

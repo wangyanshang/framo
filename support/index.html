@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Center — Framo</title>
+  <meta name="description" content="Framo Support Center: 3-step Dual-iPhone Co-Shoot pairing guide, Camera/Local Network/Photos troubleshooting, anonymous Copy Diagnostics instructions, and GitHub Issues tracker.">
+  <link rel="canonical" href="https://wangyanshang.github.io/framo/support/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../" aria-label="Framo Home">
+        <img class="brand-mark" src="../assets/favicon.svg" alt="" width="30" height="30">
+        <span>Framo</span>
+        <span class="brand-tag">iOS</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="container">
+        <p class="section-kicker">Support Center</p>
+        <h1>Co-Shoot Setup, Permissions &amp; Diagnostics</h1>
+        <p class="doc-meta">Direct troubleshooting for Dual-Frame Lock and Dual-iPhone Co-Shoot Monitor</p>
+      </div>
+    </section>
+
+    <section class="container doc-body">
+      <div class="doc-card">
+        <h2>1. Dual-iPhone Co-Shoot: 3-Step Quick Pairing</h2>
+        <p>
+          Co-Shoot Monitor links two nearby iPhones over Apple <code>MultipeerConnectivity</code> using peer-to-peer Bluetooth and Wi-Fi Direct. No cellular signal, router, or login is needed.
+        </p>
+        <ol>
+          <li><strong>Enable Radios on Both iPhones:</strong> Make sure Bluetooth and Wi-Fi toggles are ON (you do not need to be joined to any Wi-Fi network) and allow <em>Local Network</em> access when prompted by iOS.</li>
+          <li><strong>Pick Roles in Framo:</strong> On the photographer's iPhone, open the Co-Shoot icon and choose <strong>Host Camera</strong>. On the subject's iPhone, open Co-Shoot and choose <strong>Co-Shoot Monitor</strong>. Tap the nearby device name to accept the encrypted session.</li>
+          <li><strong>Tap-to-Pin &amp; Shoot:</strong> The subject sees the live feed on their monitor, taps anywhere on screen to pin exact <code>(x, y)</code> framing coordinates on the Host Camera, or double-taps to reset back to on-device AI subject tracking. Overlap the Dual-Frame Lock on the Host Camera to trigger Auto-Snap.</li>
+        </ol>
+      </div>
+
+      <div class="doc-card">
+        <h2>2. Permissions Troubleshooting</h2>
+        <h3>Camera Access</h3>
+        <p>
+          If the viewfinder stays blank, open <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Camera</strong> and verify <strong>Framo</strong> is enabled, then relaunch the app.
+        </p>
+        <h3>Local Network &amp; Bluetooth (Co-Shoot Discovery)</h3>
+        <p>
+          If two nearby iPhones do not discover each other within 5 seconds, check <strong>iOS Settings &rarr; Apps &rarr; Framo</strong> and verify <strong>Local Network</strong> and <strong>Bluetooth</strong> are both ON on both devices. Keep devices within ~10 meters on initial handshake.
+        </p>
+        <h3>Apple Photos (Lossless Original Dual-Save)</h3>
+        <p>
+          To save both the graded CCD capture and the lossless original frame seamlessly, grant <strong>Add Photos Only</strong> or <strong>Full Access</strong> under <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Photos &rarr; Framo</strong>. Full Access is only needed if you browse existing shots for Batch Non-Destructive Re-Grade.
+        </p>
+      </div>
+
+      <div class="doc-card">
+        <h2>3. Submitting Anonymous Diagnostics (Zero PII)</h2>
+        <p>
+          Framo never tracks you in the background. When reporting a bug, open <strong>Framo &rarr; Settings &rarr; Copy Diagnostics</strong> to copy a sanitized technical snapshot to your clipboard, then paste it into a new GitHub Issue.
+        </p>
+        <div class="code-block">Framo Diagnostics (Zero PII)
+App Version: 1.0.0
+Device Family: iPhone (iOS)
+Pipeline Mode: Dual-Frame Lock · 120Hz Gyro
+Median Inference: &lt;15ms on-device
+Permissions: Camera=OK, LocalNetwork=OK, Photos=OK
+Co-Shoot Transport: MultipeerConnectivity P2P</div>
+        <p>
+          Diagnostics never include your name, Apple Account, photos, GPS location, or personal identifiers.
+        </p>
+      </div>
+
+      <div class="doc-card">
+        <h2>4. File a Bug Report or Feature Request</h2>
+        <p>
+          All support requests, TestFlight launch notifications, CCD film stock suggestions, and bug reports are tracked transparently on GitHub Issues.
+        </p>
+        <div class="btn-row" style="margin-top: 16px;">
+          <a class="btn btn-primary" href="https://github.com/wangyanshang/framo/issues" target="_blank" rel="noopener noreferrer">Open GitHub Issues</a>
+          <a class="btn btn-secondary" href="../privacy/">Read Privacy Policy</a>
+          <a class="btn btn-secondary" href="../terms/">Read Terms of Service</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Framo</strong> · Support Center</div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="../support/">Support</a>
+        <a href="https://github.com/wangyanshang/framo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="../llms.txt">llms.txt</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

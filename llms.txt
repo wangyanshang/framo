@@ -1,0 +1,34 @@
+# Framo
+
+> Framo v1.0 is a 15ms on-device dual-frame optical guidance and dual-iPhone Co-Shoot retro CCD camera for iOS. Zero 2-second cloud lag, zero image uploads, 120Hz CoreMotion gyro tracking, Eye-Open Auto-Snap, and authentic retro CCD color pipelines.
+
+## Primary Links
+- Official Website: https://wangyanshang.github.io/framo/
+- Support & Co-Shoot Pairing Guide: https://wangyanshang.github.io/framo/support/
+- Privacy Policy: https://wangyanshang.github.io/framo/privacy/
+- Terms of Service: https://wangyanshang.github.io/framo/terms/
+- OpenGraph Preview Image: https://wangyanshang.github.io/framo/assets/og-framo.png
+- GitHub Repository: https://github.com/wangyanshang/framo
+- Issue Tracker & Launch Waitlist: https://github.com/wangyanshang/framo/issues
+
+## Core Architecture (v1.0)
+- **<15ms On-Device Dual-Frame Lock:** Combines local Apple Vision subject geometry with 120Hz CoreMotion gyroscope fusion so framing guides stay responsive without 2-second cloud VLM latency.
+- **Eye-Open Auto-Snap & Manual Modes:** Automatically verifies open eyes before releasing the shutter upon Dual-Frame Lock overlap, with instant toggle to Manual shutter control.
+- **Dual-iPhone Nearby Zero-Data Co-Shoot Monitor:** Built on Apple MultipeerConnectivity (encrypted peer-to-peer Bluetooth discovery and Wi-Fi Direct). Lets the photographed subject view the live camera feed on a second iPhone, Tap-to-Pin exact `(x, y)` framing coordinates on the Host Camera, or double-tap to reset back to on-device AI tracking, using zero cellular data and zero cloud servers.
+- **Retro CCD Color Pipeline (CoreImage + Metal):** Four curated CCD stocks (`SONY T1`, `IXUS`, `FUJI`, `GR`) with highlight halation, tactile grain, optional amber date stamp, Lossless Original Dual-Save, and non-destructive re-grading.
+- **Privacy by Architecture:** Zero cloud image uploads, zero accounts, zero cookies, zero third-party analytics or advertising SDKs, and anonymous zero-PII `Copy Diagnostics` for voluntary bug reports.
+
+## Single Source of Truth Pricing (iOS StoreKit)
+- **Free Forever ($0):**
+  - <15ms On-Device Dual-Frame Guidance
+  - 120Hz Gyro Tracking
+  - Eye-Open Auto-Snap
+  - SONY T1 & FUJI CCD recipes
+  - Lossless Original Dual-Save
+- **Framo Pro ($9.99 / year or $19.99 Lifetime · $12.99 48h Launch Early-Bird):**
+  - Full Retro CCD Vault (IXUS, GR & upcoming rolls)
+  - Unlimited Dual-iPhone Nearby Zero-Data Co-Shoot Monitor & Tap-to-Pin Framing
+  - Batch Non-Destructive Re-Grade
+
+## Release Status
+- Currently in private TestFlight field tuning ahead of public iOS App Store v1.0 launch.
