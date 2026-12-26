@@ -1,11 +1,11 @@
-# Framo — 72-Hour Offline Launch Playbook (v1.1.0)
+# Framo — 72-Hour Offline Launch Playbook (v1.2.0)
 
 > **OFFLINE ASSET ONLY — DO NOT AUTO-POST.**
-> Execute only after all pre-launch release gates are green, App Store v1.1.0 is live with active StoreKit IAPs, and real-device 15-second outdoor footage has replaced the website interactive preview.
+> Execute only after all pre-launch release gates are green, App Store v1.2.0 is live with active StoreKit IAPs, and real-device 15-second outdoor footage has replaced the website interactive preview.
 >
 > **Canonical Website:** `https://wangyanshang.github.io/framo/`
 > **Single Source of Truth Pricing:** Free Forever (`$0`) · Framo Pro `$9.99 / year` or `$19.99` Lifetime (`$12.99` 48-hour Launch Early-Bird).
-> **Official v1.1.0 Homage Optical Codes:** `T1-S` (Y2K Cool Flash · Free Forever), `F-400` (Cyan Street · Free Forever), `IX-85` (Warm Gold Skin · Framo Pro), `GR-28` (Hi-Contrast B&W · Framo Pro).
+> **Official v1.2.0 Linked Metallic CCD Shells:** `T1-S` (Brushed Silver-Titanium · Y2K Cool Flash · Free Forever), `F-400` (Deep Forest Metal · Cyan Street · Free Forever), `IX-85` (Warm Champagne White-Titanium · Warm Gold Skin · Framo Pro), `GR-28` (Matte Magnesium Obsidian · Hi-Contrast B&W · Framo Pro).
 
 ---
 
@@ -32,7 +32,7 @@
 | --- | --- | --- | --- |
 | **0:00 – 0:03** | **The Pain Hook:** Quick flash of a terrible tilted couple photo — top of head cropped or feet cut off, awkward wide-angle distortion. Camera tilts up to boyfriend holding iPhone looking confused. | `Every vacation photo my boyfriend takes...` | *"Wait, step back—no, tilt it up—you cut off my shoes again."* |
 | **0:03 – 0:08** | **Zero-Data Co-Shoot Magic:** Over-the-shoulder shot of both iPhones. Subject opens **Co-Shoot Monitor** (already linked over peer-to-peer Bluetooth/Wi-Fi Direct, zero cell bars needed). Subject taps the exact spot on their own screen where they want to stand; a crisp pin immediately locks onto the photographer's tactile metallic viewfinder. | `So I turned my iPhone into a live monitor (0 cell data)` | *"Watch. I just tap where I want to stand on my own phone."* |
-| **0:08 – 0:12** | **15ms Dual-Frame Lock + Auto-Snap:** Close-up on photographer's screen (Graphite Titanium / Brushed Champagne Silver chassis, Segmented LCD + AF Emerald LED, W—T focal set to `35mm`). Photographer glides the white 120Hz gyro frame onto the target box -> AF Emerald LED flashes green (`14ms`), checks open eyes, and fires **Auto-Snap** automatically. | `Overlap the box -> green lock -> Auto-Snap (<15ms)` | *(Quiet beep + crisp Two-Stage Shutter click)* |
+| **0:08 – 0:12** | **15ms Dual-Frame Lock + Auto-Snap:** Close-up on photographer's screen (Direction A colorless Apple Liquid Glass chrome, 82% CCD viewfinder, in-screen pixel OSD, floating glass focal pill set to `35`). Photographer glides the inner 120Hz gyro frame onto the outer target reticle -> optical emerald lock (`14ms`) illuminates the concentric shutter ring, checks open eyes, and fires **Auto-Snap** automatically. | `Overlap the box -> green lock -> Auto-Snap (<15ms)` | *(Quiet beep + crisp shutter click)* |
 | **0:12 – 0:15** | **CCD Reveal + Before/After Card / 3-Second Framing-Rescue Reel:** Instant split-screen comparison exported straight from Framo: left = chaotic stock photo from `0:01`; right = crisp, balanced retro **`IX-85` (Warm Gold Skin) / `T1-S` (Y2K Cool Flash)** CCD frame with subtle highlight halation and amber `98 12 26` date stamp. | `Zero cloud lag. Authentic CCD.` | *"First try. Saved both the CCD shot and lossless original."* |
 
 ### Caption & Pinned Comment Copy
@@ -58,7 +58,7 @@
 ### Author Top Comment (Post Immediately After Submitting)
 
 ```text
-Hi HN, I built Framo (v1.1.0), an iOS retro CCD camera that tries to solve two practical problems without touching a cloud server:
+Hi HN, I built Framo (v1.2.0), an iOS retro CCD camera that tries to solve two practical problems without touching a cloud server:
 
 1. Why "AI framing assistants" feel unusable in the real world
 Most recent "boyfriend camera" apps compress viewfinder frames, upload them to a cloud VLM, and speak back instructions ("tilt left, step back") 2 to 4 seconds later. By the time the hint arrives, the photographer has already moved, the subject blinked, and every user costs ongoing GPU token burn.
@@ -74,8 +74,8 @@ Even with good framing heuristics, people often have a specific composition in m
 - The subject taps anywhere on their live monitor to send normalized (x, y) anchor coordinates straight to the Host Camera's Dual-Frame target.
 - Double-tapping hands framing control back to on-device AI.
 
-3. Tactile Metallic CCD Double-Chassis & Local Metal Lab
-- Switchable Graphite Titanium (#171714 + #7A7A48) and Brushed Champagne Silver (#E5E2D6) chassis with Segmented LCD, Knurled EV Wheel, W—T optical focal presets (0.5x / 1x / 35mm / 50mm), Front Screen Soft-Flash Ring, Two-Stage Shutter, and 35mm Sprocketed Contact Sheet.
+3. Apple iOS 26 Liquid Glass × 82% CCD Viewfinder & 4 Linked Metallic Shells
+- Direction A colorless Liquid Glass interface with 82% viewfinder area, in-screen corner pixel OSD (AF-S / LOCK · 12M, R01 04/36 · EV), floating .5 / 1x / 35 / 50 glass focal pill, Front Screen Soft-Flash Ring, concentric optical emerald shutter ring, and 4 linked real-camera metallic shells: T1-S (Brushed Silver-Titanium), F-400 (Deep Forest Metal), IX-85 (Warm Champagne White-Titanium), and GR-28 (Matte Magnesium Obsidian).
 - Four custom homage optical codes implemented in CoreImage + Metal: T1-S (Y2K Cool Flash), F-400 (Cyan Street), IX-85 (Warm Gold Skin), and GR-28 (Hi-Contrast B&W) with highlight halation, tactile grain, optional amber date stamp, Lossless Original Dual-Save, Photo Import & Develop, and Before/After Comparison Card + 3-Second Framing-Rescue Reel export.
 - Zero backend servers, zero accounts, zero analytics SDKs. Even if HN sends 10,000 visitors today, our runtime cloud bill is $0 because inference and P2P sync happen strictly on-device.
 
@@ -173,9 +173,9 @@ Pricing:
 You can test the Dual-Frame Lock physics, metallic chassis toggle, and Tap-to-Pin Co-Shoot right on our homepage before downloading. Ask me anything about the optics, P2P sync, or CCD grading!
 ```
 
-### 5 Gallery Slide Outlines (`1270x760` or `16:9` Graphite Titanium / Champagne Silver Theme)
+### 5 Gallery Slide Outlines (`1270x760` or `16:9` Obsidian & Natural Titanium Liquid Glass Theme)
 
-1. **Slide 1 — Hero Value Hook:** Split showcase showing the real iOS Tactile Metallic Double-Chassis (Graphite Titanium `#171714` + `#7A7A48` & Brushed Champagne Silver `#E5E2D6`) with Dual-Frame Lock turning AF Emerald green (`14.2ms · 120Hz`) next to a crisp `IX-85` portrait output. Headline: *Overlap the Dual Frame. Shoot in 15ms.*
+1. **Slide 1 — Hero Value Hook:** Split showcase showing the real iOS Direction A Apple Liquid Glass 82% CCD viewfinder with 4 linked real-camera metallic shells (`T1-S` Brushed Silver-Titanium, `F-400` Deep Forest Metal, `IX-85` Warm Champagne White-Titanium, `GR-28` Matte Magnesium Obsidian) and Dual-Frame Lock turning optical emerald (`14.2ms · 120Hz`) next to a crisp `IX-85` portrait output. Headline: *Overlap the Dual Frame. Shoot in 15ms.*
 2. **Slide 2 — Dual-iPhone Zero-Data Co-Shoot:** Two real iPhones side by side — Peer Monitor finger tapping `(0.58, 0.42)` and Host Camera reticle snapping instantly to the pin with badge `MultipeerConnectivity · 0 B Cloud`. Headline: *Your Second iPhone Is Now a Live Director's Monitor.*
 3. **Slide 3 — 4 Homage CCD Stocks + 35mm Sprocketed Contact Sheet:** 2x2 real-photo grid comparing `T1-S` (Y2K Cool Flash), `F-400` (Cyan Street), `IX-85` (Warm Gold Skin), and `GR-28` (Hi-Contrast B&W), plus 35mm Contact Sheet batch re-grade & Before/After Comparison Card export. Headline: *Authentic CCD Halation. Never Lose the Original.*
 4. **Slide 4 — Speed & Privacy Contrast:** Clean darkroom comparison card: `Framo v1.1 (<15ms On-Device, 0 Cloud Uploads)` vs `Cloud VLM Cameras (2,000–4,000ms Lag, Uploads Frames)`. Headline: *Zero 2-Second Cloud Lag. Works Offline Everywhere.*
