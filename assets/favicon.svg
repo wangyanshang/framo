@@ -1,21 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#191B20"/>
-      <stop offset="100%" stop-color="#08080A"/>
+    <linearGradient id="spBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6A5073"/>
+      <stop offset="55%" stop-color="#3C2D42"/>
+      <stop offset="100%" stop-color="#17141B"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+    <linearGradient id="spRim" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#rim)" stroke-width="1.5"/>
-  <!-- Outer precision optical brackets -->
-  <path d="M16 24V16H24M40 16H48V24M48 40V48H40M24 48H16V40" stroke="#D1D5DB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- Inner aligned rangefinder frame -->
-  <rect x="22" y="22" width="20" height="20" rx="4.5" stroke="#F8FAFC" stroke-width="1.8" stroke-opacity="0.92"/>
-  <!-- Optical emerald lock dot -->
-  <circle cx="32" cy="32" r="3.2" fill="#34D399"/>
+  <rect width="64" height="64" rx="16" fill="url(#spBg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#spRim)" stroke-width="1.5"/>
+  <!-- Outer inspection slot brackets -->
+  <path d="M15 23V16C15 15.4477 15.4477 15 16 15H23M41 15H48C48.5523 15 49 15.4477 49 16V23M49 41V48C49 48.5523 48.5523 49 48 49H41M23 49H16C15.4477 49 15 48.5523 15 48V41" stroke="#F4EFF7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Slot grid card -->
+  <rect x="21" y="21" width="22" height="22" rx="5" fill="#FFFFFF" fill-opacity="0.12" stroke="#E5D8EB" stroke-width="1.6"/>
+  <!-- Verified seal check -->
+  <path d="M27.2 32.4L30.6 35.8L37.4 28.4" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -3,26 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Framo</title>
-  <meta name="description" content="Framo Privacy Policy: 100% on-device Vision, CoreImage, and CoreMotion processing, encrypted peer-to-peer MultipeerConnectivity Co-Shoot, local Photo Import &amp; Develop, zero image uploads, and zero tracking SDKs.">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — SlotProof</title>
+  <meta name="description" content="SlotProof Privacy Policy: 100% on-device offline capture, local GPS/compass/SHA-256 stamping, non-destructive defect markup, dual touch signatures, streaming local PDF generation, zero cloud uploads, and zero tracking SDKs.">
   <link rel="canonical" href="https://wangyanshang.github.io/framo/privacy/">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>
+    (function(){try{var t=localStorage.getItem("slotproof_theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../" aria-label="Framo Home">
+      <a class="brand" href="../" aria-label="SlotProof Home">
         <img class="brand-mark" src="../assets/favicon.svg" alt="" width="30" height="30">
-        <span>Framo</span>
-        <span class="brand-tag">iOS v1.2</span>
+        <span>SlotProof</span>
+        <span class="brand-tag">iOS v2.0.0</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="../">Overview</a>
-        <a href="../privacy/" aria-current="page">Privacy</a>
-        <a href="../terms/">Terms</a>
-        <a href="../support/">Support</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../">Overview</a>
+          <a href="../privacy/" aria-current="page">Privacy</a>
+          <a href="../terms/">Terms</a>
+          <a href="../support/">Support</a>
+        </nav>
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="false">Light</button>
+          <button type="button" class="theme-btn" data-theme-value="dark" aria-pressed="false">Dark</button>
+          <button type="button" class="theme-btn" data-theme-value="system" aria-pressed="true">System</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -30,8 +41,8 @@
     <section class="doc-hero">
       <div class="container">
         <p class="section-kicker">Privacy Policy</p>
-        <h1>100% On-Device. Zero Image Uploads.</h1>
-        <p class="doc-meta">Effective Date: December 26, 2026 · Applies to Framo v1.2 for iOS and this website</p>
+        <h1>100% On-Device. Zero Cloud Uploads.</h1>
+        <p class="doc-meta">Effective Date: December 31, 2026 &middot; Applies to SlotProof v2.0.0 for iOS and this website</p>
       </div>
     </section>
 
@@ -39,55 +50,44 @@
       <div class="doc-card">
         <h2>1. Core Privacy Principle</h2>
         <p>
-          Framo is engineered so that your camera feed, framing geometry, imported images, and captured photographs never leave your devices. We do not operate cloud image-processing servers, we do not require user accounts, and we do not embed third-party advertising, behavioral profiling, or analytics SDKs.
+          SlotProof is built so your inspection photos, GPS coordinates, compass headings, defect callouts, handwritten signatures, and generated PDF reports never leave your device unless you explicitly export or share them. We operate zero cloud storage servers, require zero user accounts, and embed zero advertising or analytics SDKs.
         </p>
       </div>
 
       <div class="doc-card">
-        <h2>2. Strictly On-Device Camera &amp; Sensor Processing</h2>
+        <h2>2. Strictly On-Device Capture &amp; PDF Generation</h2>
         <ul>
-          <li><strong>Apple Vision &amp; Face/Subject Geometry:</strong> Dual-Frame Lock subject detection, 5 Pose Silhouette Guides alignment, and Eye-Open Auto-Snap blink checks execute exclusively in local device memory via Apple Vision. Frame buffers are discarded immediately after inference.</li>
-          <li><strong>CoreMotion (120Hz Gyroscope):</strong> Device orientation and motion stabilization telemetry are read locally to damp optical guidance frames and are never logged or transmitted off-device.</li>
-          <li><strong>CoreImage &amp; Metal Rendering:</strong> Four linked metallic CCD pipelines (<code>T1-S</code>, <code>F-400</code>, <code>IX-85</code>, <code>GR-28</code>), highlight halation, optional amber date stamps, Photo Import &amp; Develop, 35mm Contact Sheet batch re-grading, and Before/After Comparison Card &amp; 3-Second Framing-Rescue Reel exports are rendered strictly on your iPhone GPU.</li>
+          <li><strong>Camera &amp; Optical Lock:</strong> Slot-guided viewfinder frames and <code>0.5&times; / 1&times; / 2&times;</code> anti-lens-jump optical locks execute strictly in local device memory via Apple AVFoundation.</li>
+          <li><strong>Location &amp; Compass Stamping (Optional):</strong> When granted, CoreLocation coordinates and compass headings are read locally only while capturing proof slots to embed human-readable timestamps and coordinates directly into your local project metadata and PDF report. Location data is never transmitted to any server.</li>
+          <li><strong>SHA-256 Hashing &amp; Streaming PDF Export:</strong> Cryptographic SHA-256 digests, non-destructive vector defect circles, dual touch signatures, and A4 / US Letter PDF documents are computed and written strictly on your iPhone.</li>
         </ul>
       </div>
 
       <div class="doc-card">
-        <h2>3. Dual-iPhone Co-Shoot Monitor (MultipeerConnectivity)</h2>
+        <h2>3. Local Project Storage &amp; Permissions</h2>
+        <ul>
+          <li><strong>Camera Permission:</strong> Required solely to preview inspection slots, lock optical lenses, and capture proof photographs.</li>
+          <li><strong>Location When In Use (Optional):</strong> Used only to stamp offline GPS coordinates and compass bearings onto captured inspection frames and PDF headers. You may disable location permission at any time and continue shooting offline.</li>
+          <li><strong>Photos Permission (Optional):</strong> Requested only if you explicitly choose to save copies to Apple Photos or import existing reference photos. By default, SlotProof isolates job-site projects inside local app storage to avoid cluttering your personal camera roll.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card">
+        <h2>4. In-App Purchases &amp; Website Privacy</h2>
+        <ul>
+          <li><strong>Apple StoreKit 2 Billing:</strong> All SlotProof Pro subscriptions and lifetime unlocks are handled directly by Apple. SlotProof never receives your payment card, billing address, or Apple Account credentials.</li>
+          <li><strong>Static Website:</strong> This website uses zero cookies, zero advertising pixels, and zero third-party tracking scripts. Standard static hosting logs are managed by GitHub Pages under GitHub's privacy policy.</li>
+          <li><strong>Voluntary Anonymous Diagnostics:</strong> If you use <em>Copy Diagnostics</em> in Settings to report a bug via GitHub Issues, only sanitized technical metadata (iOS version, device family, app version, and permission states) is copied. No photos, client names, locations, or signatures are included.</li>
+        </ul>
+      </div>
+
+      <div class="doc-card">
+        <h2>5. GDPR, Data Deletion &amp; Contact</h2>
         <p>
-          When you explicitly start a Dual-iPhone Co-Shoot session, Framo uses Apple's <code>MultipeerConnectivity</code> framework to establish a direct, end-to-end encrypted peer-to-peer connection over local Bluetooth and Wi-Fi Direct between the Host Camera iPhone and your paired Peer Monitor iPhone.
-        </p>
-        <ul>
-          <li>No preview frames, Tap-to-Pin coordinates, or shutter commands pass through any external internet server or cloud relay.</li>
-          <li>Sessions end immediately when either device disconnects or closes the Co-Shoot session.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>4. Apple Photos Library &amp; Permissions</h2>
-        <ul>
-          <li><strong>Camera Permission:</strong> Required solely to show the 82% live viewfinder, run local Dual-Frame Lock, toggle floating glass focal presets (<code>.5 / 1× / 35 / 50</code>), and capture photos.</li>
-          <li><strong>Photos Permission:</strong> Used strictly to save your captured CCD images, Lossless Original Dual-Save copies, and Before/After Comparison Cards or 3-Second Framing-Rescue Reels to your local Apple Photos library, or to load photos you explicitly select for Photo Import &amp; Develop and Batch Re-Grade in the 35mm Contact Sheet.</li>
-          <li><strong>Local Network &amp; Bluetooth Permissions:</strong> Requested only if you use Dual-iPhone Co-Shoot Monitor to discover and connect to your nearby peer iPhone.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>5. In-App Purchases &amp; Website Privacy</h2>
-        <ul>
-          <li><strong>App Store Billing:</strong> All Framo Pro subscriptions and lifetime unlocks are processed directly by Apple via StoreKit. Framo never receives your payment card, billing address, or Apple Account credentials.</li>
-          <li><strong>Static Website:</strong> This official website uses zero cookies, zero advertising pixels, and zero third-party tracking scripts. Standard infrastructure access logs are handled by GitHub Pages in accordance with GitHub's privacy policy.</li>
-          <li><strong>Optional Anonymous Diagnostics:</strong> If you tap <em>Copy Diagnostics</em> in Settings and voluntarily share a bug report via GitHub Issues, only non-identifying technical metadata (iOS version, device family, app version, permission states, and pipeline timing metrics) is copied to your clipboard. No photos, names, or location data are included.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>6. GDPR, Data Deletion &amp; Contact</h2>
-        <p>
-          Because Framo does not collect, store, or process personal data on external servers, you remain in complete control of all data on your device. Deleting your photos in Apple Photos and uninstalling Framo permanently removes all local app data and settings.
+          Because SlotProof does not collect or store personal data on external servers, you retain full physical control of every project and PDF on your device. Deleting a project inside SlotProof or uninstalling the app permanently removes all local app data.
         </p>
         <p>
-          For privacy questions, GDPR inquiries, or support requests, visit our <a href="../support/">Support Center</a> or open a ticket on our <a href="https://github.com/wangyanshang/framo/issues" target="_blank" rel="noopener noreferrer">GitHub Issue Tracker</a>.
+          For privacy questions or GDPR requests, visit our <a href="../support/">Support Center</a> or open a ticket on our <a href="https://github.com/wangyanshang/framo/issues" target="_blank" rel="noopener noreferrer">GitHub Issue Tracker</a>.
         </p>
       </div>
     </section>
@@ -95,7 +95,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Framo</strong> · Privacy Policy</div>
+      <div><strong>SlotProof</strong> &middot; Privacy Policy</div>
       <nav class="footer-links" aria-label="Footer">
         <a href="../">Home</a>
         <a href="../privacy/">Privacy</a>
@@ -106,5 +106,6 @@
       </nav>
     </div>
   </footer>
+  <script src="../assets/slotproof.js" defer></script>
 </body>
 </html>

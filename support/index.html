@@ -3,26 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support Center — Framo</title>
-  <meta name="description" content="Framo v1.2 Support Center: Apple Liquid Glass camera controls, 4 linked metallic CCD shells, 3-step Dual-iPhone Co-Shoot pairing guide, Photo Import &amp; 35mm Contact Sheet permissions, and anonymous Copy Diagnostics instructions.">
+  <meta name="color-scheme" content="light dark">
+  <title>Support Center — SlotProof</title>
+  <meta name="description" content="SlotProof v2.0.0 Support Center: offline slot-guided capture workflow, 4 industry packs, anti-lens-jump optical lock, dual signatures, PDF export troubleshooting, and zero-PII diagnostics.">
   <link rel="canonical" href="https://wangyanshang.github.io/framo/support/">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>
+    (function(){try{var t=localStorage.getItem("slotproof_theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../" aria-label="Framo Home">
+      <a class="brand" href="../" aria-label="SlotProof Home">
         <img class="brand-mark" src="../assets/favicon.svg" alt="" width="30" height="30">
-        <span>Framo</span>
-        <span class="brand-tag">iOS v1.2</span>
+        <span>SlotProof</span>
+        <span class="brand-tag">iOS v2.0.0</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="../">Overview</a>
-        <a href="../privacy/">Privacy</a>
-        <a href="../terms/">Terms</a>
-        <a href="../support/" aria-current="page">Support</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="../">Overview</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="../terms/">Terms</a>
+          <a href="../support/" aria-current="page">Support</a>
+        </nav>
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="false">Light</button>
+          <button type="button" class="theme-btn" data-theme-value="dark" aria-pressed="false">Dark</button>
+          <button type="button" class="theme-btn" data-theme-value="system" aria-pressed="true">System</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -30,73 +41,60 @@
     <section class="doc-hero">
       <div class="container">
         <p class="section-kicker">Support Center</p>
-        <h1>Co-Shoot Setup, v1.2 Liquid Glass Controls &amp; Diagnostics</h1>
-        <p class="doc-meta">Direct troubleshooting for Framo v1.2 Apple Liquid Glass CCD, Dual-Frame Lock, and Dual-iPhone Co-Shoot Monitor</p>
+        <h1>Field Guide, Permissions &amp; Zero-PII Diagnostics</h1>
+        <p class="doc-meta">Direct setup and troubleshooting for SlotProof v2.0.0 (Build 4) on iOS</p>
       </div>
     </section>
 
     <section class="container doc-body">
       <div class="doc-card">
-        <h2>1. Dual-iPhone Co-Shoot: 3-Step Quick Pairing</h2>
-        <p>
-          Co-Shoot Monitor links two nearby iPhones over Apple <code>MultipeerConnectivity</code> using peer-to-peer Bluetooth and Wi-Fi Direct. No cellular signal, router, or login is needed.
-        </p>
+        <h2>1. 4-Step Offline Inspection Workflow</h2>
         <ol>
-          <li><strong>Enable Radios on Both iPhones:</strong> Make sure Bluetooth and Wi-Fi toggles are ON (you do not need to be joined to any Wi-Fi network) and allow <em>Local Network</em> access when prompted by iOS.</li>
-          <li><strong>Pick Roles in Framo:</strong> On the photographer's iPhone, open the top Liquid Glass control popover and choose <strong>Co-Shoot &rarr; Host Camera</strong>. On the subject's iPhone, open Co-Shoot and choose <strong>Co-Shoot Monitor</strong>. Tap the nearby device name to accept the encrypted session.</li>
-          <li><strong>Remote Tap-to-Pin &amp; Shoot:</strong> The subject sees the live feed on their monitor, taps anywhere on screen to pin exact <code>(x, y)</code> framing coordinates on the Host Camera, or double-taps to reset back to on-device AI subject tracking. Overlap the Dual-Frame Lock until the optical emerald lock indicator and concentric shutter ring illuminate to trigger Eye-Open Auto-Snap.</li>
+          <li><strong>Pick an Industry Slot Pack:</strong> Create a local project and choose from <em>Airbnb &amp; Rental Turnover</em>, <em>Home &amp; Trade Service</em>, <em>Electronics &amp; Console Rental</em>, or <em>Vehicle Exterior Condition</em> (or define custom slot templates in SlotProof Pro).</li>
+          <li><strong>Lock Optical Lens &amp; Shoot Slots:</strong> Select <code>0.5&times;</code>, <code>1&times;</code>, or <code>2&times;</code> in the top Liquid Glass pill to prevent unwanted macro lens switching on close-up serial plates or fixtures. Each shutter press stamps offline GPS, compass, UTC time, and a SHA-256 hash, then auto-advances to the next slot.</li>
+          <li><strong>Drop Non-Destructive Defect Circles:</strong> Tap any captured slot to add crimson defect callouts and concise notes without altering the underlying raw image.</li>
+          <li><strong>Sign &amp; Export Instant PDF:</strong> Capture Inspector and optional Client/Tenant touch signatures directly on-device, then stream an A4 or US Letter report (including side-by-side Before/After comparisons and custom business headers in Pro).</li>
         </ol>
       </div>
 
       <div class="doc-card">
-        <h2>2. Getting Started with v1.2 Liquid Glass &amp; 4 Linked Shells</h2>
-        <ul>
-          <li><strong>4-Step Interactive Highlights Walkthrough:</strong> Replay the interactive onboarding anytime from <strong>Settings &rarr; Replay Walkthrough</strong> to test Dual-Frame Lock, the floating glass focal pill (<code>.5 / 1× / 35 / 50</code>), and the 4 linked metallic camera shells (<code>T1-S</code> Brushed Silver-Titanium, <code>F-400</code> Deep Forest Metal, <code>IX-85</code> Warm Champagne White-Titanium, and <code>GR-28</code> Matte Magnesium Obsidian).</li>
-          <li><strong>In-Screen Pixel OSD &amp; Control Popover:</strong> Top-corner pixel OSD displays <code>AF-S / LOCK · 12M</code> and <code>R01 04/36 · EV</code> directly inside the 82% viewfinder. Tap the top-right <code>...</code> Liquid Glass button to adjust Exposure EV, Self-Timer, Auto-Snap, and the warm amber date stamp.</li>
-          <li><strong>5 Pose Silhouette Guides &amp; Front Screen Soft-Flash Ring:</strong> Toggle silhouette guides directly in the viewfinder for repeatable portraits, and enable the Front Screen Soft-Flash Ring when switching to the front lens in low light.</li>
-          <li><strong>Photo Import &amp; 35mm Contact Sheet Batch Re-Grade:</strong> Import any existing image from Apple Photos to develop locally with <code>T1-S</code>, <code>F-400</code>, <code>IX-85</code>, or <code>GR-28</code>. Open the 35mm Sprocketed Contact Sheet to batch re-grade non-destructively or export a Before/After Comparison Card and 3-Second Framing-Rescue Reel.</li>
-        </ul>
-      </div>
-
-      <div class="doc-card">
-        <h2>3. Permissions Troubleshooting</h2>
+        <h2>2. Permissions Troubleshooting</h2>
         <h3>Camera Access</h3>
         <p>
-          If the viewfinder stays blank, open <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Camera</strong> and verify <strong>Framo</strong> is enabled, then relaunch the app.
+          If the viewfinder stays blank, open <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Camera</strong>, verify <strong>SlotProof</strong> is enabled, and relaunch the app.
         </p>
-        <h3>Local Network &amp; Bluetooth (Co-Shoot Discovery)</h3>
+        <h3>Location &amp; Compass Stamping (Optional)</h3>
         <p>
-          If two nearby iPhones do not discover each other within 5 seconds, check <strong>iOS Settings &rarr; Apps &rarr; Framo</strong> and verify <strong>Local Network</strong> and <strong>Bluetooth</strong> are both ON on both devices. Keep devices within ~10 meters on initial handshake.
+          If GPS coordinates show as unavailable on your report stamp, check <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Location Services &rarr; SlotProof</strong> and select <strong>While Using the App</strong> with <strong>Precise Location</strong> enabled. SlotProof continues capturing and hashing normally even when Location Services are disabled.
         </p>
-        <h3>Apple Photos (Dual-Save, Import &amp; Exports)</h3>
+        <h3>Apple Photos Export (Optional)</h3>
         <p>
-          To save graded CCD captures, Lossless Original Dual-Save copies, and Comparison Card / 3-Second Framing-Rescue Reel exports, grant <strong>Add Photos Only</strong> or <strong>Full Access</strong> under <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Photos &rarr; Framo</strong>. Full Access is recommended for Photo Import &amp; Develop and Batch Non-Destructive Re-Grade in the 35mm Contact Sheet.
+          SlotProof keeps projects isolated from your personal camera roll by default. If you choose to save a copy to Apple Photos, allow <strong>Add Photos Only</strong> under <strong>iOS Settings &rarr; Privacy &amp; Security &rarr; Photos &rarr; SlotProof</strong>.
         </p>
       </div>
 
       <div class="doc-card">
-        <h2>4. Submitting Anonymous Diagnostics (Zero PII)</h2>
+        <h2>3. Submitting Anonymous Diagnostics (Zero PII)</h2>
         <p>
-          Framo never tracks you in the background. When reporting a bug, open <strong>Framo &rarr; Settings &rarr; Copy Diagnostics</strong> to copy a sanitized technical snapshot to your clipboard, then paste it into a new GitHub Issue.
+          SlotProof never collects telemetry in the background. When reporting a bug, open <strong>SlotProof &rarr; Settings &rarr; Copy Diagnostics</strong> to copy a sanitized technical summary, then paste it into a GitHub Issue.
         </p>
-        <div class="code-block">Framo Diagnostics (Zero PII)
-App Version: 1.2.0
+        <div class="code-block">SlotProof Diagnostics (Zero PII)
+App Version: 2.0.0 (Build 4)
 Device Family: iPhone (iOS)
-UI Architecture: Direction A Liquid Glass (82% CCD Viewfinder)
-Linked Metallic Shells: T1-S, F-400, IX-85, GR-28
-Pipeline Mode: Dual-Frame Lock · 120Hz Gyro
-Median Inference: &lt;15ms on-device
-Permissions: Camera=OK, LocalNetwork=OK, Photos=OK
-Co-Shoot Transport: MultipeerConnectivity P2P</div>
+Active Pack: Airbnb &amp; Rental Turnover
+Lens Lock: 1x Optical Lock
+PDF Engine: Streaming A4 / US Letter (On-Device)
+Permissions: Camera=OK, Location=OK, Photos=Optional
+Storage Mode: Isolated Offline Project Container</div>
         <p>
-          Diagnostics never include your name, Apple Account, photos, GPS location, or personal identifiers.
+          Diagnostics never include photos, client names, signatures, GPS coordinates, or Apple Account identifiers.
         </p>
       </div>
 
       <div class="doc-card">
-        <h2>5. File a Bug Report or Feature Request</h2>
+        <h2>4. File a Bug Report or Template Request</h2>
         <p>
-          All support requests, TestFlight launch notifications, CCD film stock suggestions, and bug reports are tracked transparently on GitHub Issues.
+          SlotProof v2.0.0 (Build 4) is currently in Internal TestFlight Beta while public App Store release is pending review. All support requests, industry pack suggestions, and bug reports are tracked transparently on GitHub Issues.
         </p>
         <div class="btn-row" style="margin-top: 16px;">
           <a class="btn btn-primary" href="https://github.com/wangyanshang/framo/issues" target="_blank" rel="noopener noreferrer">Open GitHub Issues</a>
@@ -109,7 +107,7 @@ Co-Shoot Transport: MultipeerConnectivity P2P</div>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Framo</strong> · Support Center</div>
+      <div><strong>SlotProof</strong> &middot; Support Center</div>
       <nav class="footer-links" aria-label="Footer">
         <a href="../">Home</a>
         <a href="../privacy/">Privacy</a>
@@ -120,5 +118,6 @@ Co-Shoot Transport: MultipeerConnectivity P2P</div>
       </nav>
     </div>
   </footer>
+  <script src="../assets/slotproof.js" defer></script>
 </body>
 </html>

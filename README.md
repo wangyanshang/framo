@@ -1,38 +1,40 @@
-# Framo — Official Website & Public Assets
+# SlotProof — Official Website & Public Assets
 
-> **Framo v1.2** brings Apple iOS 26 Colorless Liquid Glass, an 82% classic CCD in-screen viewfinder, 4 linked real-camera metallic shells (`T1-S / F-400 / IX-85 / GR-28`), `<15ms` on-device Dual-Frame Lock, and zero-data Dual-iPhone Co-Shoot for iOS.
+> **SlotProof v2.0.0 (Build 4)** is an offline slot-guided photo proof and instant signed PDF camera for iOS (`#6A5073` Inspector Aubergine-Graphite + Apple iOS 26 Colorless Liquid Glass, Light & Dark adaptive).
 
 - **Live Website:** https://wangyanshang.github.io/framo/
-- **Support & Co-Shoot Pairing Guide:** https://wangyanshang.github.io/framo/support/
+- **Support & Field Guide:** https://wangyanshang.github.io/framo/support/
 - **Privacy Policy:** https://wangyanshang.github.io/framo/privacy/
 - **Terms of Service:** https://wangyanshang.github.io/framo/terms/
 - **LLM / Agent Index:** https://wangyanshang.github.io/framo/llms.txt
-- **Issues & Launch Waitlist:** https://github.com/wangyanshang/framo/issues
+- **Issues & Launch Tracker:** https://github.com/wangyanshang/framo/issues
 
-## Highlights (v1.2.0)
+> Availability: **iOS v2.0.0 (Build 4) Internal TestFlight Beta — Public App Store launch pending review queue.** Keeping the existing `wangyanshang/framo` repository and `/framo/` URL preserves all historical legal and support links with zero broken redirects.
 
-- **Direction A — Apple iOS 26 Colorless Liquid Glass & 82% CCD Viewfinder:** Obsidian & Natural Titanium neutral chrome, single colorless top glass capsule, origin-anchored control popover, in-screen pixel OSD (`AF-S / LOCK · 12M`, `R01 04/36 · EV`), floating `.5 · 1× · 35 · 50` glass focal pill, and concentric optical emerald shutter ring.
-- **4 Linked Real-Camera Metallic Shells:** `T1-S` (Brushed Silver-Titanium · Y2K Cool Flash), `F-400` (Deep Forest Metal · Cyan Street), `IX-85` (Warm Champagne White-Titanium · Warm Gold Skin), and `GR-28` (Matte Magnesium Obsidian · Hi-Contrast B&W).
-- **<15ms On-Device Dual-Frame Lock + 120Hz Gyro:** Runs Apple Vision geometry and CoreMotion sensor fusion strictly on-device, plus 5 Pose Silhouette Guides and Eye-Open Auto-Snap.
-- **Dual-iPhone Zero-Data Co-Shoot Monitor:** Peer-to-peer `MultipeerConnectivity` live monitor with remote Tap-to-Pin `(x, y)` framing anchors and double-tap reset to AI.
-- **Authentic Retro CCD Pipeline & Studio Exports:** Highlight halation, warm amber date stamp, Lossless Original Dual-Save, Photo Import & Develop, Front Screen Soft-Flash Ring, Before/After Comparison Card & 3-Second Framing-Rescue Reel export, and Batch Re-Grade in the 35mm Contact Sheet.
+## Highlights (v2.0.0)
 
-## Single Source of Truth Pricing
+- **4 Built-In Auto-Advancing Industry Slot Packs:** Airbnb & Rental Turnover, Home & Trade Service, Electronics & Console Rental, and Vehicle Exterior Condition.
+- **Anti-Lens-Jump Optical Lock (`0.5x / 1x / 2x`):** Explicit focal lock inside the Colorless Liquid Glass viewfinder prevents unwanted close-up macro lens switching.
+- **Offline Integrity Stamping:** On-device GPS coordinates, compass bearing, UTC timestamp, and cryptographic `SHA-256` digest without signal or cloud accounts.
+- **Non-Destructive Crimson Defect Markup:** Drop vector callout circles onto captured frames while keeping raw originals intact.
+- **Dual Touch Signatures & Streaming Signed PDF:** Inspector + Client/Tenant on-screen sign-off with instant A4 or US Letter Before/After PDF reports.
+
+## Single-Source Pricing (iOS StoreKit 2)
 
 | Tier | Price | Included |
 | --- | --- | --- |
-| **Free Forever** | `$0` | `<15ms` Dual-Frame Lock, `120Hz` Gyro Tracking, Eye-Open Auto-Snap, `T1-S` (Y2K Cool Flash · Brushed Silver-Titanium) & `F-400` (Cyan Street · Deep Forest Metal), Lossless Original Dual-Save, Photo Import & Develop |
-| **Framo Pro** | `$9.99 / year` or `$19.99` Lifetime (`$12.99` 48h Launch Early-Bird) | Full Linked CCD Shell Library (`IX-85` Warm Gold Skin · Warm Champagne White-Titanium, `GR-28` Hi-Contrast B&W · Matte Magnesium Obsidian & upcoming rolls), Unlimited Dual-iPhone Zero-Data Co-Shoot Monitor & Remote Tap-to-Pin, Batch Non-Destructive Re-Grade in 35mm Contact Sheet & Clean Watermark-Free Exports |
+| **Free Forever** | `$0` | Unlimited offline projects & slot captures, all 4 built-in packs, `0.5x / 1x / 2x` lens lock, offline GPS/compass/SHA-256 stamps, non-destructive defect markup, dual touch signatures, **3 PDF exports / month** |
+| **SlotProof Pro** | `$19.99 / year` or `$39.99` Lifetime (`$24.99` 48h Launch Early-Bird) | Unlimited PDF exports, custom business header & logo, true Before/After side-by-side PDF layout, custom slot templates, raw evidence bundle export |
 
 ## Repository Layout
 
-- `index.html` — Landing page with interactive Direction A Liquid Glass 82% CCD viewfinder (`T1-S` / `F-400` / `IX-85` / `GR-28` linked metallic shells + floating focal pill + control popover), Co-Shoot Tap-to-Pin demo, competitor matrix, pricing, FAQ, and JSON-LD
+- `index.html` — Landing page with interactive 4-pack slot camera, lens lock, crimson defect markup, live HTML5 signature canvas, notarized A4/US Letter Before/After PDF preview, competitor comparison matrix, StoreKit 2 pricing, FAQ, and bottom `Release History`
 - `privacy/index.html` — Apple App Store & GDPR Privacy Policy
-- `terms/index.html` — Standard Apple EULA & In-App Purchase Terms
-- `support/index.html` — 3-step Co-Shoot setup, v1.2 Liquid Glass controls & 35mm Contact Sheet guide, permissions, and zero-PII diagnostics workflow
-- `assets/site.css`, `assets/rangefinder.js`, `assets/favicon.svg`, `assets/og-framo.png` — Obsidian & Natural Titanium Liquid Glass styling, zero-dependency interactive scripts, icon, and 1200x630 OG preview
+- `terms/index.html` — Standard Apple EULA & StoreKit 2 Billing Terms
+- `support/index.html` — 4-step offline inspection field guide, permissions help, and zero-PII diagnostics template
+- `assets/site.css`, `assets/slotproof.js`, `assets/favicon.svg`, `assets/og-slotproof.png`, `assets/og-framo.png` — Light/Dark adaptive `#6A5073` + Colorless Liquid Glass styling, zero-dependency interactive demo, brand icon, and `1200x630` social preview images
 - `robots.txt`, `sitemap.xml`, `llms.txt` — Search and AI discovery metadata
-- `docs/LAUNCH_PLAYBOOK_72H.md` — Offline 72-hour launch scripts and channel assets
+- `docs/LAUNCH_PLAYBOOK_72H.md` — Strictly offline 72-hour launch playbook (zero external auto-posting)
 
 ## Local Preview
 
